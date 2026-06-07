@@ -1,0 +1,4 @@
+sample=SRR001666
+mapped_percent=98.02
+OK
+Finished

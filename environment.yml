@@ -1,0 +1,13 @@
+name: variant_hw
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - fastqc
+  - bwa
+  - samtools
+  - freebayes
+  - sra-tools
+  - graphviz
+  - pip

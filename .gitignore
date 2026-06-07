@@ -1,0 +1,27 @@
+# Raw and reference data
+data/raw/
+data/sra/
+data/ref/
+
+# Large alignment files
+*.sam
+*.bam
+*.bai
+
+# Optional large sequencing outputs
+*.fastq
+*.fastq.gz
+*.sra
+
+# redun database/cache
+redun/.redun/redun.db
+redun/.redun/redun.db-*
+.redun/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db

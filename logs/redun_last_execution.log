@@ -1,0 +1,28 @@
+Exec 8485b001-eeb0-4acc-9a9d-37a5ddfcd9d2 [ DONE ] 2026-06-07 17:10:27:  run workflow.py main (project=variant_hw.pipeline, redun.version=0.44.1, user=lilianna)
+Duration: 0:06:24.09
+
+| JOB STATUS 2026/06/07 10:16:51
+| TASK                                       PENDING RUNNING  FAILED  CACHED    DONE   TOTAL
+| 
+| ALL                                              0       0       0       0       9       9
+| variant_hw.pipeline.call_variants                0       0       0       0       1       1
+| variant_hw.pipeline.main                         0       0       0       0       1       1
+| variant_hw.pipeline.parse_flagstat               0       0       0       0       1       1
+| variant_hw.pipeline.run_bwa_mem                  0       0       0       0       1       1
+| variant_hw.pipeline.run_fastqc                   0       0       0       0       1       1
+| variant_hw.pipeline.run_flagstat                 0       0       0       0       1       1
+| variant_hw.pipeline.sam_to_bam                   0       0       0       0       1       1
+| variant_hw.pipeline.sort_bam                     0       0       0       0       1       1
+| variant_hw.pipeline.write_mapping_decision       0       0       0       0       1       1
+
+Jobs: 9 (DONE: 9, CACHED: 0, FAILED: 0)
+--------------------------------------------------------------------------------
+Job cb0eb3cd [ DONE ] 2026-06-07 17:10:27:  variant_hw.pipeline.main(r1='../data/raw/SRR001666_1.fastq.gz', r2='../data/raw/SRR001666_2.fastq.gz', ref='../data/ref/ecoli.fa', sample='SRR001666') 
+  Job 660c0230 [ DONE ] 2026-06-07 17:10:27:  variant_hw.pipeline.run_fastqc('../data/raw/SRR001666_1.fastq.gz', '../data/raw/SRR001666_2.fastq.gz', '../results/fastqc') 
+  Job fbb7d556 [ DONE ] 2026-06-07 17:10:27:  variant_hw.pipeline.run_bwa_mem('../data/ref/ecoli.fa', '../data/raw/SRR001666_1.fastq.gz', '../data/raw/SRR001666_2.fastq.gz', '../results/SRR001666.redun.sam') 
+  Job c0cccede [ DONE ] 2026-06-07 17:12:48:  variant_hw.pipeline.sam_to_bam(File(path=../results/SRR001666.redun.sam, hash=88e50a41), '../results/SRR001666.redun.bam') 
+  Job 4c841009 [ DONE ] 2026-06-07 17:14:11:  variant_hw.pipeline.run_flagstat(File(path=../results/SRR001666.redun.bam, hash=3e20d256), '../results/SRR001666.redun.flagstat.txt') 
+  Job 10410ca8 [ DONE ] 2026-06-07 17:14:19:  variant_hw.pipeline.parse_flagstat(File(path=../results/SRR001666.redun.flagstat.txt, hash=64a0a766)) 
+  Job 5b882f4f [ DONE ] 2026-06-07 17:14:19:  variant_hw.pipeline.write_mapping_decision(98.02, 'SRR001666', '../results/redun_mapping_quality.txt') 
+  Job 3d12badd [ DONE ] 2026-06-07 17:14:19:  variant_hw.pipeline.sort_bam(File(path=../results/SRR001666.redun.bam, hash=3e20d256), '../results/SRR001666.redun.sorted.bam', File(path=../results/redun_mapping_quality.txt, hash=aac9d423)) 
+  Job c15c2cd0 [ DONE ] 2026-06-07 17:15:09:  variant_hw.pipeline.call_variants('../data/ref/ecoli.fa', File(path=../results/SRR001666.redun.sorted.bam, hash=702d8b38), '../results/SRR001666.redun.vcf') 

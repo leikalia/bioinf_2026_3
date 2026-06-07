@@ -1,0 +1,8 @@
+{'bam': File(path=../results/SRR001666.redun.bam, hash=3e20d256),
+ 'decision': File(path=../results/redun_mapping_quality.txt, hash=aac9d423),
+ 'fastqc_dir': '../results/fastqc',
+ 'flagstat': File(path=../results/SRR001666.redun.flagstat.txt, hash=64a0a766),
+ 'mapped_percent': 98.02,
+ 'sam': File(path=../results/SRR001666.redun.sam, hash=88e50a41),
+ 'sorted_bam': File(path=../results/SRR001666.redun.sorted.bam, hash=702d8b38),
+ 'vcf': File(path=../results/SRR001666.redun.vcf, hash=77124a7d)}
